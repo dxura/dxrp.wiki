@@ -1,1 +1,1 @@
-# Community Server Guide
+# Server Guide
