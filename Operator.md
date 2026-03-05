@@ -2,45 +2,53 @@
 
 ## **How to Set Up an S&Box DXRP Community Server**
 
-* Log Into the DXRP Website
-* First, go to the DXRP website at dxrp.net and log in using your Steam account.
+Log Into the DXRP Website
+First, go to the DXRP website at dxrp.net
 
-Screenshot 
-![alt](url) 
+![alt](https://i.imgur.com/JDZazXG.png)
 
-Screenshot 
-![alt](url)
+Log in using your Steam account at the top right.
+
+
+![alt](https://i.imgur.com/8jlFWz6.png) 
+
 
 ## **Dashboard**
 Once you are logged in, you will be taken to your **Dashboard**.
-screenshot
-![alt](url)
+
+![alt](https://i.imgur.com/QvcemWv.png)
 
 In the top-right corner, you will see your **Server Name**. 
 On the top left header you will see:
 **Dashboard | Servers | Players | …v | Settings**
 
 Click the Servers tab. This will open the page showing your servers.
-screenshot
-![alt](url)
 
-Next, click on your server name to open the Server Status Page
+![alt](https://i.imgur.com/Vs4uaKj.png)
 
-screenshot![alt](url)
+Next, click on your server name.
+
+![alt](https://i.imgur.com/GPrMR8E.png)
+
+This will open the Server Status Page.
+
+![alt](https://i.imgur.com/HWEB6l9.png)
 
 ## **Adding a map**
 You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
-screenshot ![alt](url)
+![alt](https://i.imgur.com/fug86DG.png)
+
+![alt](https://i.imgur.com/GIkkjAy.png)
                  
 Or Select your map Custom in the …v Drop down **Menu**
 
-screenshot ![alt](url)
+![alt](https://i.imgur.com/8Y59y9A.png)
 
 Press the Add button.
 then paste in your custom map here.
 
-screenshot ![alt](url)
+![alt](https://i.imgur.com/aWvGhc2.png)
 
 ## Authorization Token
 Generate Your Authorization Token
@@ -48,12 +56,14 @@ Generate Your Authorization Token
 On the right-hand side of the server status page, you will see a section labeled **Actions**.
 Click the Refresh icon ↻  labeled **Regenerate Token**.
 
-screenshot ![alt](url)
+![alt](https://i.imgur.com/OSVSSGr.png)
 
 After the token is regenerated, click it to copy it to your clipboard.
 
 _You will also need the following launch command:_
+```
 ./sbox-server.exe +game dxura.rp +authorize TOKEN
+```
 
 Replace **TOKEN** with the token you copied.
 
@@ -62,23 +72,24 @@ Open the **Game Directory**
 Now navigate to your s&box installation folder.
 
 The default location is usually:
-`C:\Program Files (x86)\Steam\steamapps\common\sbox`
+```
+C:\Program Files (x86)\Steam\steamapps\common\sbox
+```
 
 ### _**Windows 10**_
 Hold Shift + Right-click inside the folder
-screenshot ![alt](url)
 
 Click Open **PowerShell window** here
+
+![alt](https://i.imgur.com/kwuqEPY.png)
 
 ### _**Windows 11**_
 **Opening the Terminal**
 Right-click the folder
 
-screenshot ![alt](url)
-
 Click **Open in Terminal**
 
-screenshot ![alt](url)
+![alt](https://i.imgur.com/w4PqDtG.png)
 
 
 ## Starting the Server
@@ -90,6 +101,8 @@ paste the **launch command**:
 
 Replace _**TOKEN**_ with the token you copied earlier.
 Press Enter and the server should begin loading.
+
+![alt](https://i.imgur.com/ry7efuf.png)
 
 
 ## Creating an Auto-Restart Script
@@ -131,8 +144,6 @@ Also replace Token with your authorization token.
 
 ## Running the Server
 Simply double-click:
-
-screenshot ![alt](url)
 
 start-server.bat
 This will start the server and automatically restart if it stops or crashes.
