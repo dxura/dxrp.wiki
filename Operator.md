@@ -136,7 +136,8 @@ Make sure the file type is set to All Files, not .txt.
 Edit the Server Path
 You will need to change:
 `C:\sbox\sbox-server.exe`
-to the correct location of your **s&box server executable.
+to the correct location of your **s&box server executable**
+
 Example:
 `C:\Program Files (x86)\Steam\steamapps\common\sbox\sbox-server.exe`
 Also replace Token with your authorization token.
