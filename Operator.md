@@ -109,6 +109,7 @@ Press Enter and the server should begin loading.
 To make sure your server automatically restarts when it stops or crashes, you should create a restart loop.
 ### Create the Batch File
 Open Notepad Paste the following code:
+
 ```
 @echo off
 title sbox-server - dxura.rp
@@ -118,7 +119,7 @@ color 0A
 echo [%date% %time%] Starting sbox-server...
 echo ----------------------------------------
 
-C:\sbox\sbox-server.exe +game dxura.rp +authorize Token
+"C:\Program Files (x86)\Steam\steamapps\common\sbox\sbox-server.exe" +game dxura.rp +authorize wX0HXMZ01kY3RD2T0qRVB58winJs4xCifILRQapQD20Q7Ajh5gXcBRhA7Q9LZSL1
 
 echo.
 echo [%date% %time%] Server stopped or crashed.
@@ -127,6 +128,7 @@ echo.
 timeout /t 5 /nobreak
 goto start
 ```
+
 
 Save the file as:
 start-server.bat
