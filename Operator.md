@@ -107,7 +107,7 @@ Click the Refresh icon ↻  labeled **Regenerate Token**.
 
 * After the token is regenerated, click it to copy it to your clipboard.
 
-_You will also need the following launch command:_
+* _You will also need the following launch command:_
 ```
 ./sbox-server.exe +game dxura.rp +authorize TOKEN
 ```
