@@ -52,7 +52,7 @@ then paste in your custom map here.
 
 It will use the last bit of the URL from the sbox URL replacing the `/` with a `.`
 
-![alt](https://i.imgur.com/KGCvdr5.png)
+![alt](https://i.imgur.com/p8umaBT.png)
 
 ![alt](https://i.imgur.com/hgxCWNz.png)
 
