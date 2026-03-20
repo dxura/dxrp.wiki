@@ -8,22 +8,30 @@ Log Into the DXRP Website
 
 * First, go to [dxrp.net](dxrp.net) and login.
 
-*  ![alt](https://i.imgur.com/JDZazXG.png)
+
+
+***
+![alt](https://i.imgur.com/JDZazXG.png)
+***
 
 *  Log in using your Steam account at the top right.
 
 
-* ![alt](https://i.imgur.com/8jlFWz6.png) 
-
+***
+![alt](https://i.imgur.com/8jlFWz6.png) 
+***
 
 
 
 
 
 ## **Dashboard**
+***
 *  Once you are logged in, you will be taken to your **Dashboard**.
 
-*  ![alt](https://i.imgur.com/QvcemWv.png)
+***
+![alt](https://i.imgur.com/QvcemWv.png)
+***
 
 *  In the top-right corner, you will see your **Server Name**. 
 
@@ -32,65 +40,79 @@ Log Into the DXRP Website
 
 *  Click the Servers tab. This will open the page showing your servers.
 
-* [alt](https://i.imgur.com/Vs4uaKj.png)
+***
+![alt](https://i.imgur.com/Vs4uaKj.png)
+***
 
 *  Next, click on your server name.
 
-* ![alt](https://i.imgur.com/GPrMR8E.png)
+***
+![alt](https://i.imgur.com/GPrMR8E.png)
+***
 
 *  This will open the Server Status Page.
 
-* ![alt](https://i.imgur.com/HWEB6l9.png)
-
+***
+![alt](https://i.imgur.com/HWEB6l9.png)
+***
 
 
 
 
 ## **Adding a map**
-You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
+***
+* You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
+***
 ![alt](https://i.imgur.com/fug86DG.png)
-
+***
 ![alt](https://i.imgur.com/GIkkjAy.png)
-                 
-Or Select your map Custom in the …v Drop down **Menu**
+***                 
+
+* Or Select your map Custom in the …v Drop down **Menu**
 
 ![alt](https://i.imgur.com/8Y59y9A.png)
 
-Press the Add button.
+* Press the Add button.
 
-Then paste in your custom map here.
+* Then paste in your custom map here.
 
-It will use the last part of the URL from the sbox website URL, replacing the `/` with a `.`
+* It will use the last part of the URL from the sbox website URL, replacing the `/` with a `.`
 
+***
 ![alt](https://i.imgur.com/p8umaBT.png)
-
+***
 ![alt](https://i.imgur.com/ReTwYsK.png)
+***
 
-You will need to make a prefab for all the fittings inside this S&box Editor and then upload it to the map edit section.
+* You will need to make a prefab for all the fittings inside this S&box Editor and then upload it to the map edit section.
 
+***
 ![alt](https://i.imgur.com/iZDWsf0.png)
-
+***
 
 
 
 
 ## Authorization Token
+***
 Generate Your Authorization Token
 
-On the right-hand side of the server status page, you will see a section labeled **Actions**.
+* On the right-hand side of the server status page, you will see a section labeled **Actions**.
 Click the Refresh icon ↻  labeled **Regenerate Token**.
 
+***
 ![alt](https://i.imgur.com/OSVSSGr.png)
+***
 
-After the token is regenerated, click it to copy it to your clipboard.
+* After the token is regenerated, click it to copy it to your clipboard.
 
 _You will also need the following launch command:_
 ```
 ./sbox-server.exe +game dxura.rp +authorize TOKEN
 ```
 
-Replace **TOKEN** with the token you copied.
+* Replace **TOKEN** with the token you copied.
 
 ## Game Directory
 Open the **Game Directory**
@@ -112,31 +134,37 @@ Click Open **PowerShell window** here
 **Opening the Terminal**
 Right-click the folder
 
-Click **Open in Terminal**
+* Click **Open in Terminal**
 
+***
 ![alt](https://i.imgur.com/w4PqDtG.png)
+***
 
 
 
 
 
 ## Starting the Server
-Once the powershell or terminal opens, 
+***
+
+* Once the powershell or terminal opens, 
 paste the **launch command**:
 ```
 ./sbox-server.exe +game dxura.rp +authorize TOKEN
 ```
 
-Replace _**TOKEN**_ with the token you copied earlier.
-Press Enter and the server should begin loading.
+* Replace _**TOKEN**_ with the token you copied earlier.
+* Press Enter and the server should begin loading.
 
+***
 ![alt](https://i.imgur.com/ry7efuf.png)
-
+***
 
 ## Creating an Auto-Restart Script
-To make sure your server automatically restarts when it stops or crashes, you should create a restart loop.
+***
+* To make sure your server automatically restarts when it stops or crashes, you should create a restart loop.
 ### Create the Batch File
-Open Notepad Paste the following code:
+* Open Notepad Paste the following code:
 
 ```
 @echo off
@@ -158,26 +186,32 @@ goto start
 ```
 
 
-Save the file as:
-start-server.bat
-Make sure the file type is set to All Files, not .txt.
+* Save the file as:
+**start-server.bat**
+* Make sure the file type is set to All Files, not .txt.
  
 
-Edit the Server Path
-You will need to change:
+## Edit the Server Path
+***
+
+*You will need to change:
 `C:\sbox\sbox-server.exe`
 to the correct location of your **s&box server executable**
 
-Example:
+* Example:
 `C:\Program Files (x86)\Steam\steamapps\common\sbox\sbox-server.exe`
-Also replace Token with your authorization token.
+* Also replace Token with your authorization token.
 
 
 ## Running the Server
-Simply double-click:
+***
+* Simply double-click:
 
-start-server.bat
-This will start the server and automatically restart if it stops or crashes.
+**start-server.bat**
+* This will start the server and automatically restart if it stops or crashes.
 
 
+***
 Your DXRP community server should now be running.
+***
+
