@@ -86,7 +86,7 @@
 ***
 ![alt](https://i.imgur.com/p8umaBT.png)
 ***
-![alt](https://i.imgur.com/ReTwYsK.png)
+![alt](https://i.imgur.com/kJ4oXls.png)
 ***
 
 * You will need to make a prefab for all the fittings inside this S&box Editor and then upload it to the map edit section.
