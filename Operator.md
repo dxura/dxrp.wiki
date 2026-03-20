@@ -13,6 +13,10 @@ Log in using your Steam account at the top right.
 ![alt](https://i.imgur.com/8jlFWz6.png) 
 
 
+
+
+
+
 ## **Dashboard**
 Once you are logged in, you will be taken to your **Dashboard**.
 
@@ -34,6 +38,10 @@ This will open the Server Status Page.
 
 ![alt](https://i.imgur.com/HWEB6l9.png)
 
+
+
+
+
 ## **Adding a map**
 You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
@@ -49,8 +57,6 @@ Press the Add button.
 
 Then paste in your custom map here.
 
-![alt](https://i.imgur.com/aWvGhc2.png)
-
 It will use the last part of the URL from the sbox website URL, replacing the `/` with a `.`
 
 ![alt](https://i.imgur.com/p8umaBT.png)
@@ -59,7 +65,11 @@ It will use the last part of the URL from the sbox website URL, replacing the `/
 
 You will need to make a prefab for all the fittings inside this S&box Editor and then upload it to the map edit section.
 
-![alt](https://i.imgur.com/s36CNzh.png)
+![alt](https://i.imgur.com/iZDWsf0.png)
+
+
+
+
 
 ## Authorization Token
 Generate Your Authorization Token
@@ -101,6 +111,9 @@ Right-click the folder
 Click **Open in Terminal**
 
 ![alt](https://i.imgur.com/w4PqDtG.png)
+
+
+
 
 
 ## Starting the Server
