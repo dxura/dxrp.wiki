@@ -1,16 +1,19 @@
-# Server Guide
+
 
 ## **How to Set Up an S&Box DXRP Community Server**
+***
+
 
 Log Into the DXRP Website
-First, go to the DXRP website at dxrp.net
 
-![alt](https://i.imgur.com/JDZazXG.png)
+* First, go to [dxrp.net](dxrp.net) and login.
 
-Log in using your Steam account at the top right.
+*  ![alt](https://i.imgur.com/JDZazXG.png)
+
+*  Log in using your Steam account at the top right.
 
 
-![alt](https://i.imgur.com/8jlFWz6.png) 
+* ![alt](https://i.imgur.com/8jlFWz6.png) 
 
 
 
@@ -18,25 +21,26 @@ Log in using your Steam account at the top right.
 
 
 ## **Dashboard**
-Once you are logged in, you will be taken to your **Dashboard**.
+*  Once you are logged in, you will be taken to your **Dashboard**.
 
-![alt](https://i.imgur.com/QvcemWv.png)
+*  ![alt](https://i.imgur.com/QvcemWv.png)
 
-In the top-right corner, you will see your **Server Name**. 
-On the top left header you will see:
+*  In the top-right corner, you will see your **Server Name**. 
+
+*  On the top left header you will see:
 **Dashboard | Servers | Players | …v | Settings**
 
-Click the Servers tab. This will open the page showing your servers.
+*  Click the Servers tab. This will open the page showing your servers.
 
-![alt](https://i.imgur.com/Vs4uaKj.png)
+* [alt](https://i.imgur.com/Vs4uaKj.png)
 
-Next, click on your server name.
+*  Next, click on your server name.
 
-![alt](https://i.imgur.com/GPrMR8E.png)
+* ![alt](https://i.imgur.com/GPrMR8E.png)
 
-This will open the Server Status Page.
+*  This will open the Server Status Page.
 
-![alt](https://i.imgur.com/HWEB6l9.png)
+* ![alt](https://i.imgur.com/HWEB6l9.png)
 
 
 
