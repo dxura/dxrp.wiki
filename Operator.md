@@ -50,6 +50,12 @@ then paste in your custom map here.
 
 ![alt](https://i.imgur.com/aWvGhc2.png)
 
+It will use the last bit of the URL from the sbox URL replacing the `/` with a `.`
+
+![alt](https://i.imgur.com/KGCvdr5.png)
+
+![alt](https://i.imgur.com/hgxCWNz.png)
+
 ## Authorization Token
 Generate Your Authorization Token
 
