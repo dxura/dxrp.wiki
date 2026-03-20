@@ -19,14 +19,14 @@ Log Into the DXRP Website
 
 ***
 ![alt](https://i.imgur.com/8jlFWz6.png) 
-***
+
 
 
 
 
 
 ## **Dashboard**
-***
+
 *  Once you are logged in, you will be taken to your **Dashboard**.
 
 ***
@@ -54,13 +54,13 @@ Log Into the DXRP Website
 
 ***
 ![alt](https://i.imgur.com/HWEB6l9.png)
-***
+
 
 
 
 
 ## **Adding a map**
-***
+
 * You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
 ***
@@ -89,13 +89,13 @@ Log Into the DXRP Website
 
 ***
 ![alt](https://i.imgur.com/iZDWsf0.png)
-***
+
 
 
 
 
 ## Authorization Token
-***
+
 Generate Your Authorization Token
 
 * On the right-hand side of the server status page, you will see a section labeled **Actions**.
@@ -115,19 +115,19 @@ _You will also need the following launch command:_
 * Replace **TOKEN** with the token you copied.
 
 ## Game Directory
-Open the **Game Directory**
-Now navigate to your s&box installation folder.
+* Open the **Game Directory**
+* Now navigate to your s&box installation folder.
 
-The default location is usually:
+* The default location is usually:
 ```
 C:\Program Files (x86)\Steam\steamapps\common\sbox
 ```
 
 ### _**Windows 10**_
-Hold Shift + Right-click inside the folder
+* Hold Shift + Right-click inside the folder
 
-Click Open **PowerShell window** here
-
+* Click Open **PowerShell window** here
+***
 ![alt](https://i.imgur.com/kwuqEPY.png)
 
 ### _**Windows 11**_
@@ -138,14 +138,14 @@ Right-click the folder
 
 ***
 ![alt](https://i.imgur.com/w4PqDtG.png)
-***
+
 
 
 
 
 
 ## Starting the Server
-***
+
 
 * Once the powershell or terminal opens, 
 paste the **launch command**:
@@ -158,10 +158,10 @@ paste the **launch command**:
 
 ***
 ![alt](https://i.imgur.com/ry7efuf.png)
-***
+
 
 ## Creating an Auto-Restart Script
-***
+
 * To make sure your server automatically restarts when it stops or crashes, you should create a restart loop.
 ### Create the Batch File
 * Open Notepad Paste the following code:
@@ -192,7 +192,7 @@ goto start
  
 
 ## Edit the Server Path
-***
+
 
 *You will need to change:
 `C:\sbox\sbox-server.exe`
