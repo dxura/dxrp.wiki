@@ -4,7 +4,7 @@
 ***
 
 
-Log Into the DXRP Website
+## 1. **Log Into the DXRP Website**
 
 * First, go to [dxrp.net](dxrp.net) and login.
 
@@ -25,7 +25,7 @@ Log Into the DXRP Website
 
 
 
-## **Dashboard**
+##  2. **Dashboard**
 
 *  Once you are logged in, you will be taken to your **Dashboard**.
 
@@ -59,7 +59,7 @@ Log Into the DXRP Website
 
 
 
-## **Adding a map**
+## 3. **Adding a map**
 
 * You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
@@ -94,7 +94,7 @@ Log Into the DXRP Website
 
 
 
-## Authorization Token
+## #4 **Authorization Token**
 
 Generate Your Authorization Token
 
@@ -144,7 +144,7 @@ Right-click the folder
 
 
 
-## Starting the Server
+## #5 **Starting the Server**
 
 
 * Once the powershell or terminal opens, 
@@ -191,10 +191,10 @@ goto start
 * Make sure the file type is set to All Files, not .txt.
  
 
-## Edit the Server Path
+## #6 **Edit the Server Path**
 
 
-*You will need to change:
+* You will need to change:
 `C:\sbox\sbox-server.exe`
 to the correct location of your **s&box server executable**
 
@@ -203,7 +203,7 @@ to the correct location of your **s&box server executable**
 * Also replace Token with your authorization token.
 
 
-## Running the Server
+## #7 **Running the Server**
 ***
 * Simply double-click:
 
