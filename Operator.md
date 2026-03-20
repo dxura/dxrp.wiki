@@ -75,6 +75,10 @@
 
 * Press the Add button.
 
+***
+![alt](https://i.imgur.com/OFq6sk9.png)
+***
+
 * Then paste in your custom map here.
 
 * It will use the last part of the URL from the sbox website URL, replacing the `/` with a `.`
