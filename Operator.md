@@ -46,15 +46,20 @@ Or Select your map Custom in the …v Drop down **Menu**
 ![alt](https://i.imgur.com/8Y59y9A.png)
 
 Press the Add button.
-then paste in your custom map here.
+
+Then paste in your custom map here.
 
 ![alt](https://i.imgur.com/aWvGhc2.png)
 
-It will use the last bit of the URL from the sbox URL replacing the `/` with a `.`
+It will use the last part of the URL from the sbox website URL, replacing the `/` with a `.`
 
 ![alt](https://i.imgur.com/p8umaBT.png)
 
-![alt](https://i.imgur.com/hgxCWNz.png)
+![alt](https://i.imgur.com/ReTwYsK.png)
+
+You will need to make a prefab for all the fittings inside this S&box Editor and then upload it to the map edit section.
+
+![alt](https://i.imgur.com/s36CNzh.png)
 
 ## Authorization Token
 Generate Your Authorization Token
