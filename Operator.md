@@ -4,7 +4,7 @@
 ***
 
 
-## 1. **Log Into the DXRP Website**
+## #1. **Log Into the DXRP Website**
 
 * First, go to [dxrp.net](dxrp.net) and login.
 
@@ -25,7 +25,7 @@
 
 
 
-##  2. **Dashboard**
+##  #2. **Dashboard**
 
 *  Once you are logged in, you will be taken to your **Dashboard**.
 
@@ -59,7 +59,7 @@
 
 
 
-## 3. **Adding a map**
+## #3. **Adding a map**
 
 * You can select your map by clicking the **Edit** and use the drop-down menu where it says **Map**. 
 
