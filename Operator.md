@@ -118,7 +118,7 @@ Click the Refresh icon ↻  labeled **Regenerate Token**.
 
 * Replace **TOKEN** with the token you copied.
 
-## Game Directory
+Game Directory
 * Open the **Game Directory**
 * Now navigate to your s&box installation folder.
 
@@ -127,14 +127,14 @@ Click the Refresh icon ↻  labeled **Regenerate Token**.
 C:\Program Files (x86)\Steam\steamapps\common\sbox
 ```
 
-### _**Windows 10**_
+_**Windows 10**_
 * Hold Shift + Right-click inside the folder
 
 * Click Open **PowerShell window** here
 ***
 ![alt](https://i.imgur.com/kwuqEPY.png)
 
-### _**Windows 11**_
+_**Windows 11**_
 **Opening the Terminal**
 Right-click the folder
 
@@ -164,10 +164,10 @@ paste the **launch command**:
 ![alt](https://i.imgur.com/ry7efuf.png)
 
 
-## Creating an Auto-Restart Script
+Creating an Auto-Restart Script
 
 * To make sure your server automatically restarts when it stops or crashes, you should create a restart loop.
-### Create the Batch File
+Create the Batch File
 * Open Notepad Paste the following code:
 
 ```
