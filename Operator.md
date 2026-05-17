@@ -144,10 +144,6 @@ Right-click the folder
 ![alt](https://i.imgur.com/w4PqDtG.png)
 
 
-
-
-
-
 ## #5 **Starting the Server**
 
 
@@ -213,6 +209,25 @@ to the correct location of your **s&box server executable**
 
 **start-server.bat**
 * This will start the server and automatically restart if it stops or crashes.
+
+## 8. Running the Server with Docker (Linux)
+
+An official Docker image is available to run a DXRP server on Linux with automatic updates via SteamCMD.
+
+**Image:** `dxura/sbox:latest`
+
+### DXRP
+
+```bash
+docker run -d --restart unless-stopped dxura/sbox:latest +game dxura.rp +authorize <TOKEN>
+```
+
+Replace `<TOKEN>` with the authorization token generated in [step 4](#4-authorization-token).
+
+The `--restart unless-stopped` flag ensures the container automatically restarts if it stops or crashes, equivalent to the batch script in [step 5](#5-starting-the-server).
+
+Any standard s&box dedicated server arguments can be appended at the end.  
+See the [official documentation](https://sbox.game/dev/doc/systems/networking-multiplayer/dedicated-servers/) for the full list.
 
 
 ***
